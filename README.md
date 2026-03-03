@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Sehar Waseem
 
-I’m a Software Engineering student from Pakistan, currently in my 3rd semester (final exams ongoing).
+I’m a Software Engineering student from Pakistan, currently in my 4th semester.
 
 I am currently doing an online, unpaid internship at Rhombix Technologies in Web Development.
 
