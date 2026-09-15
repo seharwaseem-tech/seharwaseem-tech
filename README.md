@@ -4,7 +4,7 @@ I'm a Software Engineering student from Pakistan, currently in my 5th semester.
 
 I'm interested in **Web Development** and currently learning and improving my skills in **HTML, CSS, JavaScript, and Bootstrap**.
 
-I have completed **three online Frontend Development internships** at Rhombix Technologies, InternGrow, and Progre, where I gained practical experience by working on different frontend tasks and projects.
+I have completed **three online Frontend Development internships** at Rhombix Technologies, InternGrow, and Progree, where I gained practical experience by working on different frontend tasks and projects.
 
 I am also learning Web Development through a course at **Bano Qabil**.
 
