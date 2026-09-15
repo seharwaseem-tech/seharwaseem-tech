@@ -1,41 +1,32 @@
-### 👋 Hi, I'm Sehar Waseem
+# 👋 Hi, I'm Sehar Waseem
 
-I'm a Software Engineering student from Pakistan. I have completed my 4th 
-semester, and my 5th semester begins soon.
+I'm a Software Engineering student from Pakistan, currently in my 5th semester.
 
-I have completed two online, unpaid internships in Web Development:
-- **Rhombix Technologies** – Frontend projects using HTML, CSS, and JavaScript
-- **InternGrow** – 1-month Frontend Development internship
+I'm interested in **Web Development** and currently learning and improving my skills in **HTML, CSS, JavaScript, and Bootstrap**.
 
-I am currently enrolled in a **Web Development course at Bano Qabil**, 
-learning HTML and CSS in depth. I have also learned **Bootstrap**, and I 
-am currently learning **JavaScript** to strengthen my frontend skills. 
-I have completed online courses in **Introduction to Python** and 
-**Generative AI**, and hold certificates for both.
+I have completed **three online Frontend Development internships** at Rhombix Technologies, InternGrow, and Progre, where I gained practical experience by working on different frontend tasks and projects.
 
-My goal is to become a skilled and independent Software Engineer, In Sha Allah. 
-Right now, I am focusing on learning step by step, managing my studies, and 
-gaining practical experience.
+I am also learning Web Development through a course at **Bano Qabil**.
 
----
+My goal is to become a skilled Software Engineer, In Sha Allah, and keep improving through learning and practice.
 
-### 💼 Current Focus
-- Web Development course at Bano Qabil (HTML & CSS)
-- Learning JavaScript
-- Building small practice projects using HTML, CSS, Bootstrap & JavaScript
+## 💻 Skills
 
-### 🎯 Goals
-- Improve logic and problem-solving skills
-- Build a strong foundation in web development
-- Gain practical experience through internships and courses
-- Grow as a confident and skilled developer
+* HTML
+* CSS
+* JavaScript
+* Bootstrap
+* Python
+* C++
 
-### 🌟 A Little About Me
-I believe in learning step by step and improving through daily practice. 
-I focus on consistency, patience, and building a strong foundation in 
-software engineering. This is the beginning of my developer journey, and 
-I am motivated to grow with time.
+## 🌱 Currently Learning
 
----
+* Web Development
+* JavaScript
+* Frontend Development
 
-#LearningJourney #SoftwareEngineeringStudent #StepByStepGrowth #CodeWithSehar
+## 📌 My Goal
+
+To keep learning, build better projects, and grow as a Software Engineer.
+
+#LearningJourney #WebDevelopment #SoftwareEngineering
