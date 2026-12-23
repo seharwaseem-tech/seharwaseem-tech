@@ -1,32 +1,38 @@
-# 👋 Hi, I'm Sehar Waseem
+# Hi, I'm Sehar Waseem
 
-I'm a Software Engineering student from Pakistan, currently in my 5th semester.
+BS Software Engineering student (5th semester) at Lahore College for Women University, Lahore, Pakistan. CGPA 3.66.
 
-I'm interested in **Web Development** and currently learning and improving my skills in **HTML, CSS, JavaScript, and Bootstrap**.
+I build web projects with HTML, CSS and JavaScript, and I am currently learning backend development with Node.js, Express and MongoDB.
 
-I have completed **three online Frontend Development internships** at Rhombix Technologies, InternGrow, and Progree, where I gained practical experience by working on different frontend tasks and projects.
+## About me
+- Completed a Web Development course at BanoQabil (HTML, CSS, JavaScript, Git and GitHub)
+- Completed a remote Web Development internship at Rhombix Technologies (Jan-Mar 2026)
+- Matric (Computer Science) A+ and ICS A+
+- Currently learning backend development and building SkillSprint, a course-aware practice planner, as my Operating Systems project
 
-I am also learning Web Development through a course at **Bano Qabil**.
+## Skills
+HTML5, CSS3, JavaScript, Bootstrap, Python, C++, Git, GitHub, VS Code, MS Office
 
-My goal is to become a skilled Software Engineer, In Sha Allah, and keep improving through learning and practice.
+## Currently learning
+Node.js, Express, MongoDB, Mongoose, REST APIs, EJS, SQL
 
-## 💻 Skills
+## Featured projects
+- Student Enrollment Management System - Python, Flask and SQLite university team project with login, role-based access and course enrollment. My contribution: authentication module, project setup, CI/CD pipeline and documentation.
+  https://github.com/seharwaseem-tech/Student-Enrollment-Management-System
+- Snake Game - JavaScript game with DOM manipulation, event handling and game logic.
+  https://github.com/seharwaseem-tech/snake-game
+- Tic-Tac-Toe Game - interactive two-player JavaScript game.
+  https://github.com/seharwaseem-tech/Tic-Tac-Toe-Game-JS
+- Coffee Shop Website - responsive HTML, CSS and JavaScript website.
+  https://github.com/seharwaseem-tech/BanoQabil-CoffeeShop
+- Simon Says Game - JavaScript memory game.
+  https://github.com/seharwaseem-tech/Simon-Says-Game-JS
+- To-Do List App - JavaScript task manager.
+  https://github.com/seharwaseem-tech/My-Little-To-Do-List
 
-* HTML
-* CSS
-* JavaScript
-* Bootstrap
-* Python
-* C++
+## Goal
+To grow as a software engineer through learning, practice and real projects, and to earn a remote internship where I can contribute and keep improving.
 
-## 🌱 Currently Learning
-
-* Web Development
-* JavaScript
-* Frontend Development
-
-## 📌 My Goal
-
-To keep learning, build better projects, and grow as a Software Engineer.
-
-#LearningJourney #WebDevelopment #SoftwareEngineering
+## Contact
+- LinkedIn: https://www.linkedin.com/in/sehar-waseem-482471409
+- Email: seharwaseem4675851@gmail.com
