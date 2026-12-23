@@ -11,7 +11,18 @@ I build web projects with HTML, CSS and JavaScript, and I am currently learning 
 - Currently learning backend development and building SkillSprint, a course-aware practice planner, as my Operating Systems project
 
 ## Skills
-HTML5, CSS3, JavaScript, Bootstrap, Python, C++, Git, GitHub, VS Code, MS Office
+<ul>
+  <li>HTML5</li>
+  <li>CSS3</li>
+  <li>JavaScrip</li>
+  <li>Bootstrap</li>
+  <li>Python</li>
+  <li>C++</li>
+  <li>Git</li>
+  <li>GitHub</li>
+  <li>VS Code</li>
+  <li>MS Office</li>
+</ul>
 
 ## Currently learning
 Node.js, Express, MongoDB, Mongoose, REST APIs, EJS, SQL
